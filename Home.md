@@ -49,7 +49,7 @@ This wiki provides comprehensive documentation for the Diffusion Language Model 
 
 - **Repository**: [https://github.com/MissaouiYassine1/diffusion-lm](https://github.com/MissaouiYassine1/diffusion-lm)
 - **Issues**: [GitHub Issues](/issues)
-- **Projects**: [Scrum Board](/projects)
+- **Projects**: [Scrum Board](/projects/4)
 - **Pull Requests**: [PRs](/pulls)
 
 ## 👥 Contributors
